@@ -1,14 +1,15 @@
 # Hi, I'm Mahmoud Tharwat 👋
 
-### 🚀 Data Analyst | Data Scientist | AI Enthusiast
+### 🚀 Data Analyst | Data Scientist 
 
 Passionate about transforming raw data into actionable insights and building intelligent solutions using Data Science and Machine Learning.
+Let's solve problems with data
 
 ---
 
 ## 👨‍💻 About Me
 
-* 🎓 Computer Science Student
+* 🎓 Computer Science Greduation
 * 📊 Data Analyst specialized in Power BI, Excel, SQL, and Data Visualization
 * 🤖 Data Scientist focused on Machine Learning and Deep Learning
 * 📈 Passionate about transforming data into actionable business insights
